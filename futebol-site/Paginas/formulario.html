@@ -1,0 +1,95 @@
+<!-- formulario.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário - Futebol Pro</title>
+
+    <!-- CSS corrigido -->
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="icon" href="../img/favicon.png">
+</head>
+
+<body id="topo">
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="tabela.html">Tabela</a></li>
+            <li><a href="formulario.html">Formulário</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h1>Formulário de Pesquisa Futebol</h1>
+    <h2>Responda sobre suas preferências no futebol</h2>
+
+    <form>
+        <fieldset>
+            <legend>Informações do Torcedor</legend>
+
+            <label>Nome:</label>
+            <input type="text" placeholder="Digite seu nome" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Digite seu email" required>
+
+            <label>Idade:</label>
+            <input type="number" placeholder="Digite sua idade" required>
+
+            <label>Data de nascimento:</label>
+            <input type="date" required>
+
+            <label>Cor favorita do seu time:</label>
+            <input type="color">
+
+            <label>Time favorito:</label>
+
+            <input type="radio" name="time" required> Flamengo<br>
+            <input type="radio" name="time"> Barcelona<br>
+            <input type="radio" name="time"> Real Madrid<br>
+            <input type="radio" name="time"> PSG<br><br>
+
+            <label>Competições que você acompanha:</label>
+
+            <input type="checkbox" required> Copa do Mundo<br>
+            <input type="checkbox"> Champions League<br>
+            <input type="checkbox"> Libertadores<br>
+            <input type="checkbox"> Brasileirão<br><br>
+
+            <label>Posição favorita:</label>
+            <select required>
+                <option value="">Selecione</option>
+                <option>Goleiro</option>
+                <option>Zagueiro</option>
+                <option>Meio-campo</option>
+                <option>Atacante</option>
+            </select>
+
+            <label>Jogador favorito:</label>
+            <input type="text" placeholder="Ex: Messi">
+
+            <label>Comentário:</label>
+            <textarea rows="5" placeholder="Digite sua opinião sobre futebol"></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+
+        </fieldset>
+    </form>
+
+    <br>
+
+    <a href="#topo">Voltar ao topo</a>
+
+</div>
+
+</body>
+</html>
